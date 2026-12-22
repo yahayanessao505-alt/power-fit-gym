@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+/*photos*/
+.photos  {
+    margin: 50px 0;
+    padding: 0 10%;
+}
+.photos  .page {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 45px;
+    color: chocolate;
+}
+
+h1{
+    font-size: 35px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: -25px;
+    color: chocolate;
+}
+.photos  .force {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 45px;
+    margin: 15px;
+}
+
+
+.photos p {
+    text-align: center;
+    margin-top: -30px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    color: chocolate;
+}
+.photos p1 {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    font-size: 35px;
+    padding: 5px; 
+    font-family: 'Dancing Script', cursive;
+}
+.photos p2 {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    font-size: 15px;
+    padding: 5px; 
+}
+.list-photos  {
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.list-photos  img{
+    box-shadow: 0 0 9px rgb(0 , 0, 0 , 0.1);
+    width: 350px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+     
+}
+h3{
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+    color: chocolate;
+}
+
+.list-photos  .photos-1{
+    transition: 0.5s ease-out;
+    cursor: pointer;
+    padding: 15PX;
+   
+}
+.list-photos  .photos-1:hover{
+    transform: scale(1.05);
+}
+
+/*services*/
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+   
+}
+.menu ul{
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: chocolate;
+}
+
+/*socials*/
+.socials {
+   background-color: black;
+   padding: 15px;
+   margin-top: 15px;
+}
+.socials .icons-socials{
+    display: flex;
+    justify-content: center;
+    gap: 75PX;
+    color: #fff;
+    padding: 10px;
+    font-size: 25px;
+}
+.socials .Contacts{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 20px;
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.socials .Contacts a{
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+  text-decoration: none;
+}
+.socials .Contacts a:hover{
+  transform: scale(1.05);
+  background-color: chocolate;
+  border-radius: 10px;
+}
+h4{
+    color: #fff;
+    margin-bottom: 5px;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.a-propos-de-moi{
+    color: #fff;
+    text-align: center;
+    margin: 5px;
+    font-size: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
